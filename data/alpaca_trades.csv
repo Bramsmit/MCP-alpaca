@@ -1201,3 +1201,5 @@ timestamp,order_id,symbol,side,qty,price,entry_price,notional_usd,profit_usd,pro
 2026-12-05T12:57:32.351732+00:00,6782fbcd-6ff6-4cd9-9c57-d2413eceb16f,BCH/USD,buy,1.104086,163.4972,,180.515,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
 2026-12-05T12:57:32.352062+00:00,9a3b62ca-7fcd-4073-8716-06906b7497d1,DOGE/USD,buy,5111.378534,0.043833,,224.0471,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
 2026-12-05T21:12:29.222601+00:00,9bca665c-aecd-4851-9f68-70419a3d9844,CRV/USD,buy,2138.721258,0.117891,,252.136,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
+2026-12-06T11:42:04.690655+00:00,445cb9d6-8380-4b1f-bc88-59e046799dfa,UNI/USD,sell,50.136186744,3.809,2.5014,190.9687,64.5835,51.32,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
+2026-12-06T11:42:05.672445+00:00,5fd6272c-d922-4abe-b995-13c3882ef4f0,DOGE/USD,sell,5103.711466198,0.046058,,235.0667,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
