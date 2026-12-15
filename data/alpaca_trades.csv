@@ -1231,3 +1231,7 @@ timestamp,order_id,symbol,side,qty,price,entry_price,notional_usd,profit_usd,pro
 2026-12-13T22:37:20.100415+00:00,5ea1884f-ea0d-458b-86a2-619b402f3f47,LINK/USD,buy,26.722498,7.1455,,190.9456,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
 2026-12-14T10:29:25.576888+00:00,ebdf3d69-14b4-4fb2-9dd1-cbd526ea2fca,LINK/USD,sell,26.682414253,7.193,,191.9266,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
 2026-12-14T10:29:25.577302+00:00,7407ac11-8fb0-474c-af53-ded0eea979b4,AVAX/USD,buy,33.319796,5.7321,,190.9924,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
+2026-12-15T08:18:40.771575+00:00,6f5b091b-8437-4bfc-b67c-90a1a3db94ec,AVAX/USD,sell,33.269816306,5.7904,,192.6455,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
+2026-12-15T08:18:40.771942+00:00,2c997f26-de97-45a3-a0cd-59b4ca7312be,DOT/USD,buy,374.588817,0.549269,,205.75,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
+2026-12-15T08:18:40.772172+00:00,5a228514-50f2-451d-96cd-811c89a7d38d,LINK/USD,buy,26.611122,7.1779,,191.012,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
+2026-12-15T08:18:40.772395+00:00,8f37d72b-b2bb-49fc-8166-acfd783e41f3,UNI/USD,buy,49.27063,3.8768,,191.0124,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
