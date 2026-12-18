@@ -1247,3 +1247,4 @@ timestamp,order_id,symbol,side,qty,price,entry_price,notional_usd,profit_usd,pro
 2026-12-17T03:01:33.717805+00:00,2cc0cb7e-4111-45af-830e-6b151c994231,LINK/USD,sell,27.793301419,7.0565,,196.1234,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
 2026-12-17T03:01:33.718237+00:00,681ad978-ab7d-4904-9060-902ee72a40bf,DOT/USD,sell,389.235492665,0.553832,,215.5711,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
 2026-12-17T17:05:01.081838+00:00,87f146a0-2402-4dde-ab2e-1063f211a361,LTC/USD,sell,4.800130987,41.4308,,198.8733,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
+2026-12-18T01:13:55.515911+00:00,5627fc67-2924-4823-b4ec-5348b73ee252,LTC/USD,buy,4.710656,40.9883,,193.0818,,,,maker 0.15% + $0.25 vast per zijde (fictief Bitvavo-model)
